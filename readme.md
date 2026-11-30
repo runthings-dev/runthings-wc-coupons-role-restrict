@@ -145,6 +145,10 @@ Yes, this plugin works alongside other WooCommerce coupon restrictions such as m
 
 ## Changelog
 
+### 1.1.5 - 30th November 2026
+
+- Update WordPress tested-up-to metadata to 7.2.
+
 ### 1.1.4 - 16th November 2026
 
 - Update WordPress tested-up-to metadata to 7.1.
